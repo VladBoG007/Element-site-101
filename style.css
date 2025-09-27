@@ -1,0 +1,46 @@
+body{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	overflow: hidden;
+}
+.load{
+	width: 200px;
+	height: 200px;
+	border: 50px solid red;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 30px;
+	animation: anim 2s infinite;
+}
+.itemLoad{
+	width: 200px;
+	height: 200px;
+	border-right: 50px solid orange;
+	border-bottom: 50px solid orange;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-size: 30px;
+	position: absolute;
+	border-right-width: 60px;
+	border-left-width: 60px;
+	padding: 20px;
+	margin-top: -9px;
+	z-index: 100;
+}
+@keyframes anim{
+	0%{
+		border-color: red;
+	}
+	50%{
+		border-color: orange;
+	}
+	100%{
+		border-color: red;
+	}
+}
